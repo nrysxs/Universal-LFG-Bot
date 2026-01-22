@@ -1,0 +1,19 @@
+{
+  "servers": [
+    {"name": "North America East", "value": "NA East"},
+    {"name": "North America West", "value": "NA West"},
+    {"name": "Europe", "value": "Europe"},
+    {"name": "Asia", "value": "Asia"},
+    {"name": "Oceania", "value": "Oceania"}
+  ],
+  "categories": [
+    {"name": "Casual", "value": "Casual"},
+    {"name": "Competitive", "value": "Competitive"},
+    {"name": "Custom", "value": "Custom"}
+  ],
+  "platforms": [
+    {"name": "PC", "value": "PC"},
+    {"name": "Console", "value": "Console"},
+    {"name": "Mobile", "value": "Mobile"}
+  ]
+}

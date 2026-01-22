@@ -1,0 +1,40 @@
+{
+  "name": "universal-lfg-bot",
+  "version": "1.0.0",
+  "description": "A fully-featured, customizable Discord bot for managing Looking For Group (LFG) posts in any gaming or community server",
+  "main": "bot.js",
+  "type": "module",
+  "scripts": {
+    "start": "node bot.js",
+    "dev": "node --watch bot.js"
+  },
+  "keywords": [
+    "discord",
+    "discord-bot",
+    "lfg",
+    "looking-for-group",
+    "gaming",
+    "team-finder",
+    "voice-channels",
+    "redis"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "discord.js": "^14.14.1",
+    "dotenv": "^16.4.5",
+    "ioredis": "^5.3.2"
+  },
+  "devDependencies": {},
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/Universal-LFG-Bot.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/Universal-LFG-Bot/issues"
+  },
+  "homepage": "https://github.com/yourusername/Universal-LFG-Bot#readme"
+}
